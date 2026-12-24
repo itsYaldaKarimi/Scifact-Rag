@@ -1,0 +1,236 @@
+﻿{
+    "baseline_pilot":  {
+                           "dataset":  "SciFact",
+                           "split":  "development",
+                           "total_evaluated":  30,
+                           "metrics":  {
+                                           "accuracy":  0.3333,
+                                           "macro_f1":  0.3333,
+                                           "per_class_metrics":  {
+                                                                     "SUPPORT":  {
+                                                                                     "precision":  0.375,
+                                                                                     "recall":  0.3,
+                                                                                     "f1":  0.3333
+                                                                                 },
+                                                                     "CONTRADICT":  {
+                                                                                        "precision":  0.375,
+                                                                                        "recall":  0.3,
+                                                                                        "f1":  0.3333
+                                                                                    },
+                                                                     "NOT_ENOUGH_INFO":  {
+                                                                                             "precision":  0.2857,
+                                                                                             "recall":  0.4,
+                                                                                             "f1":  0.3333
+                                                                                         }
+                                                                 },
+                                           "confusion_matrix":  {
+                                                                    "SUPPORT":  {
+                                                                                    "SUPPORT":  3,
+                                                                                    "CONTRADICT":  2,
+                                                                                    "NOT_ENOUGH_INFO":  5
+                                                                                },
+                                                                    "CONTRADICT":  {
+                                                                                       "SUPPORT":  2,
+                                                                                       "CONTRADICT":  3,
+                                                                                       "NOT_ENOUGH_INFO":  5
+                                                                                   },
+                                                                    "NOT_ENOUGH_INFO":  {
+                                                                                            "SUPPORT":  3,
+                                                                                            "CONTRADICT":  3,
+                                                                                            "NOT_ENOUGH_INFO":  4
+                                                                                        }
+                                                                }
+                                       },
+                           "sentence_assessment_coverage":  null
+                       },
+    "v1_pilot":  {
+                     "dataset":  "SciFact",
+                     "split":  "development",
+                     "total_evaluated":  30,
+                     "metrics":  {
+                                     "accuracy":  0.4667,
+                                     "macro_f1":  0.4568,
+                                     "per_class_metrics":  {
+                                                               "SUPPORT":  {
+                                                                               "precision":  0.5833,
+                                                                               "recall":  0.7,
+                                                                               "f1":  0.6364
+                                                                           },
+                                                               "CONTRADICT":  {
+                                                                                  "precision":  0.4286,
+                                                                                  "recall":  0.3,
+                                                                                  "f1":  0.3529
+                                                                              },
+                                                               "NOT_ENOUGH_INFO":  {
+                                                                                       "precision":  0.3636,
+                                                                                       "recall":  0.4,
+                                                                                       "f1":  0.381
+                                                                                   }
+                                                           },
+                                     "confusion_matrix":  {
+                                                              "SUPPORT":  {
+                                                                              "SUPPORT":  7,
+                                                                              "CONTRADICT":  1,
+                                                                              "NOT_ENOUGH_INFO":  2
+                                                                          },
+                                                              "CONTRADICT":  {
+                                                                                 "SUPPORT":  2,
+                                                                                 "CONTRADICT":  3,
+                                                                                 "NOT_ENOUGH_INFO":  5
+                                                                             },
+                                                              "NOT_ENOUGH_INFO":  {
+                                                                                      "SUPPORT":  3,
+                                                                                      "CONTRADICT":  3,
+                                                                                      "NOT_ENOUGH_INFO":  4
+                                                                                  }
+                                                          }
+                                 },
+                     "sentence_assessment_coverage":  null
+                 },
+    "v2_pilot":  {
+                     "dataset":  "SciFact",
+                     "split":  "development",
+                     "total_evaluated":  30,
+                     "metrics":  {
+                                     "accuracy":  0.3667,
+                                     "macro_f1":  0.2931,
+                                     "per_class_metrics":  {
+                                                               "SUPPORT":  {
+                                                                               "precision":  0.3846,
+                                                                               "recall":  0.5,
+                                                                               "f1":  0.4348
+                                                                           },
+                                                               "CONTRADICT":  {
+                                                                                  "precision":  0.0,
+                                                                                  "recall":  0.0,
+                                                                                  "f1":  0.0
+                                                                              },
+                                                               "NOT_ENOUGH_INFO":  {
+                                                                                       "precision":  0.3529,
+                                                                                       "recall":  0.6,
+                                                                                       "f1":  0.4444
+                                                                                   }
+                                                           },
+                                     "confusion_matrix":  {
+                                                              "SUPPORT":  {
+                                                                              "SUPPORT":  5,
+                                                                              "CONTRADICT":  0,
+                                                                              "NOT_ENOUGH_INFO":  5
+                                                                          },
+                                                              "CONTRADICT":  {
+                                                                                 "SUPPORT":  4,
+                                                                                 "CONTRADICT":  0,
+                                                                                 "NOT_ENOUGH_INFO":  6
+                                                                             },
+                                                              "NOT_ENOUGH_INFO":  {
+                                                                                      "SUPPORT":  4,
+                                                                                      "CONTRADICT":  0,
+                                                                                      "NOT_ENOUGH_INFO":  6
+                                                                                  }
+                                                          }
+                                 },
+                     "sentence_assessment_coverage":  {
+                                                          "expected":  1282,
+                                                          "accepted":  835,
+                                                          "missing":  447,
+                                                          "coverage":  0.6513
+                                                      }
+                 },
+    "v2_1_pilot":  {
+                       "dataset":  "SciFact",
+                       "split":  "development",
+                       "total_evaluated":  30,
+                       "metrics":  {
+                                       "accuracy":  0.3667,
+                                       "macro_f1":  0.2315,
+                                       "per_class_metrics":  {
+                                                                 "SUPPORT":  {
+                                                                                 "precision":  0.0,
+                                                                                 "recall":  0.0,
+                                                                                 "f1":  0.0
+                                                                             },
+                                                                 "CONTRADICT":  {
+                                                                                    "precision":  1.0,
+                                                                                    "recall":  0.1,
+                                                                                    "f1":  0.1818
+                                                                                },
+                                                                 "NOT_ENOUGH_INFO":  {
+                                                                                         "precision":  0.3448,
+                                                                                         "recall":  1.0,
+                                                                                         "f1":  0.5128
+                                                                                     }
+                                                             },
+                                       "confusion_matrix":  {
+                                                                "SUPPORT":  {
+                                                                                "SUPPORT":  0,
+                                                                                "CONTRADICT":  0,
+                                                                                "NOT_ENOUGH_INFO":  10
+                                                                            },
+                                                                "CONTRADICT":  {
+                                                                                   "SUPPORT":  0,
+                                                                                   "CONTRADICT":  1,
+                                                                                   "NOT_ENOUGH_INFO":  9
+                                                                               },
+                                                                "NOT_ENOUGH_INFO":  {
+                                                                                        "SUPPORT":  0,
+                                                                                        "CONTRADICT":  0,
+                                                                                        "NOT_ENOUGH_INFO":  10
+                                                                                    }
+                                                            }
+                                   },
+                       "sentence_assessment_coverage":  {
+                                                            "expected":  1282,
+                                                            "accepted":  1282,
+                                                            "missing":  0,
+                                                            "coverage":  1.0
+                                                        }
+                   },
+    "v2_1_full":  {
+                      "dataset":  "SciFact",
+                      "split":  "development",
+                      "total_evaluated":  300,
+                      "metrics":  {
+                                      "accuracy":  0.3633,
+                                      "macro_f1":  0.1872,
+                                      "per_class_metrics":  {
+                                                                "SUPPORT":  {
+                                                                                "precision":  0.0,
+                                                                                "recall":  0.0,
+                                                                                "f1":  0.0
+                                                                            },
+                                                                "CONTRADICT":  {
+                                                                                   "precision":  0.1429,
+                                                                                   "recall":  0.0156,
+                                                                                   "f1":  0.0282
+                                                                               },
+                                                                "NOT_ENOUGH_INFO":  {
+                                                                                        "precision":  0.3686,
+                                                                                        "recall":  0.9643,
+                                                                                        "f1":  0.5333
+                                                                                    }
+                                                            },
+                                      "confusion_matrix":  {
+                                                               "SUPPORT":  {
+                                                                               "SUPPORT":  0,
+                                                                               "CONTRADICT":  2,
+                                                                               "NOT_ENOUGH_INFO":  122
+                                                                           },
+                                                               "CONTRADICT":  {
+                                                                                  "SUPPORT":  0,
+                                                                                  "CONTRADICT":  1,
+                                                                                  "NOT_ENOUGH_INFO":  63
+                                                                              },
+                                                               "NOT_ENOUGH_INFO":  {
+                                                                                       "SUPPORT":  0,
+                                                                                       "CONTRADICT":  4,
+                                                                                       "NOT_ENOUGH_INFO":  108
+                                                                                   }
+                                                           }
+                                  },
+                      "sentence_assessment_coverage":  {
+                                                           "expected":  14459,
+                                                           "accepted":  14459,
+                                                           "coverage":  1.0
+                                                       }
+                  }
+}

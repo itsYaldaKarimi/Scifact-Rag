@@ -1,0 +1,7 @@
+datasets==5.2.0
+faiss-cpu==1.16.1
+numpy==2.5.5
+requests==2.34.2
+sentence-transformers==6.3.0
+torch==2.16.0
+pytest==9.2.0

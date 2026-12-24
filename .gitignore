@@ -1,0 +1,11 @@
+/.env
+/.env.*
+/.venv/
+/data/
+/reports/*
+!/reports/results_summary.json
+__pycache__/
+.pytest_cache/
+*.pyc
+*.bak
+*_backup.py
